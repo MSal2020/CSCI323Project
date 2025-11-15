@@ -1,0 +1,13 @@
+{
+  "model": "EfficientNetB0",
+  "timestamp": "20251109_103636",
+  "total_epochs": 30,
+  "training_time_minutes": 282.5121022502581,
+  "final_train_accuracy": 0.3587164878845215,
+  "final_val_accuracy": 0.390524297952652,
+  "best_val_accuracy": 0.39975613355636597,
+  "final_train_loss": 1.642491102218628,
+  "final_val_loss": 1.570363163948059,
+  "trainable_params": 4337283,
+  "total_params": 4379306
+}

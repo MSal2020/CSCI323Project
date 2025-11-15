@@ -1,0 +1,13 @@
+{
+  "model": "VGG16",
+  "timestamp": "20251108_071204",
+  "total_epochs": 31,
+  "training_time_minutes": 324.5829737861951,
+  "final_train_accuracy": 0.4687826633453369,
+  "final_val_accuracy": 0.5586134791374207,
+  "best_val_accuracy": 0.5633165240287781,
+  "final_train_loss": 26.317523956298828,
+  "final_val_loss": 13.918936729431152,
+  "trainable_params": 14847815,
+  "total_params": 14847815
+}
